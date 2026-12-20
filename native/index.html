@@ -1,21 +1,45 @@
-<html>
-    <head>
-        <title>Форма входа</title>
-        <link rel = "stylesheet" href="./styles.css">
-    </head>
-    <body>
-        <header class = "header">Шапка</header>
-        <main class = "main">
-            <div class = "card">
-                <hd>Войти через соцсети</hd>
-                <button>Войти через телегу</button>
-                <button>Войти через Google</button>
-                <hd>Вход</hd>
-                <input>    
-                <input>
-                <button>Войти</button>
-            </div>
-        </main>
-        <footer class = "footer">Подвал</footer>
-    </body>
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <title>Форма входа</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src = "index.js" defer></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+  </head>
+  <body>
+    <header class="header">
+      <p class="logo">JavaScript</p>
+      <nav aria-label="Главная навигация">
+        <a href = "/">Главная</a>
+        <a href = "/aboutus">О нас</a>
+      </nav>
+    </header>
+
+    <main class="main">
+      <div class="card">
+        <h1 id = "form-title">Вход в аккаунт</h1>
+        <h2 class="card-header">Войти через соцсети</h2>
+          <div class="social-btns">
+            <button type="button" class="social-btn tg">Войти через Telegram</button>
+            <button type="button" class="social-btn ggl">Войти через Google</button>
+          </div>
+          <h2 class="card-header">Вход по логину и паролю </h2>
+          <form class = "login-form" aria-labelledby="form-title">
+            <label for="login">Логин</label>
+            <input id="login" type="text" placeholder="Логин" required>
+            <label for="password">Пароль</label>
+            <input id="password" type="password" placeholder="Пароль" required aria-describedby="message-box">
+            <label class="checkbox-label">
+              <input type="checkbox" id="remember">сохранять сессию
+            </label>
+
+            <!-- условный вывод сообщений-->
+             <div id="message-box" class="message-box" role="alert" aria-live="assertive"></div>
+            <button type="submit" class="primary-btn">Войти</button>   
+        </form>
+      </div>
+    </main>
+    <footer class="footer"><p>JavaScript</p></footer>
+  </body>
 </html>
